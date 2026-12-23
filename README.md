@@ -19,7 +19,7 @@ GitFlow, PEP 8, атомарных коммитов и код-ревью чер�
 
    ```bash
    git clone https://github.com/north743/bank-operations-widget.git
-   cd bank-operations-widget
+   cd bank-operations-widgetЫ
    ## Модуль `generators`
 
 Модуль `src/generators.py` содержит генераторы для потоковой обработки
@@ -62,3 +62,15 @@ for number in card_number_generator(1, 5):
 # 0000 0000 0000 0004
 # 0000 0000 0000 0005
 ```
+## Декоратор log
+
+Модуль `src.decorators.log` содержит декоратор `log` для логирования вызовов функций.
+
+### Использование
+
+```python
+from src.decorators.log import log
+
+@log(filename="mylog.txt")
+def my_function(x, y):
+    return x + y
