@@ -1,11 +1,17 @@
 [flake8]
-max-line-length = 100
+max-line-length = 120
+extend-ignore = E203, W503
 exclude =
     .git,
     __pycache__,
     venv,
     .venv,
+    env,
     build,
-    dist
+    dist,
+    .mypy_cache,
+    .pytest_cache,
+    .idea
 per-file-ignores =
-    __init__.py:F401
+    tests/*: S101
+max-complexity = 10

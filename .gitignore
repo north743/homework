@@ -26,3 +26,9 @@ Thumbs.db
 # Env
 .env
 .coverage
+
+# Project-specific
+*.egg-info/
+dist/
+build/
+htmlcov/
